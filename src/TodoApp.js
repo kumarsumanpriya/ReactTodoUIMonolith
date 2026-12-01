@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import { Button, TextField, Container, Typography, Grid, Card, CardContent, IconButton } from '@mui/material';
+import { Button, TextField, Container, Typography, Card, CardContent, IconButton } from '@mui/material';
 import { Delete } from '@mui/icons-material';
-import { Box } from '@mui/material';
+// import { Box } from '@mui/material';
 
 const API_BASE_URL = 'http://20.232.8.11:8000';
 
